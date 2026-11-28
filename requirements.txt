@@ -1,0 +1,5 @@
+flask
+pytube
+instaloader
+TikTokApi
+kivy
