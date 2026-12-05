@@ -24,3 +24,7 @@ Abra `http://127.0.0.1:5000/index`. Os arquivos baixados vão para a pasta `down
 ## Estado
 
 Protótipo sem manutenção. Bibliotecas como `pytube` costumam quebrar quando o YouTube muda, e as partes de Instagram e TikTok (`app.py`) não foram validadas. Use só para conteúdo seu ou com permissão, respeitando os termos das plataformas e os direitos autorais.
+
+---
+
+Se este projeto te ajuda, você pode apoiar com um café: [buymeacoffee.com/lucasleria](https://buymeacoffee.com/lucasleria)
